@@ -1,0 +1,1 @@
+var e=`https://moe-portfolio.mohammad-alshaikh.workers.dev`;function t(t){return e+t}export{t};

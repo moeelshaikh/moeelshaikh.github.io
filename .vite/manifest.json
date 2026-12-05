@@ -1,0 +1,145 @@
+{
+  "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
+    "file": "_next/static/chunks/app-route-prefetch-policy-Bs2w5Irv.js",
+    "name": "app-route-prefetch-policy",
+    "src": "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "virtual:vinext-app-browser-entry"
+    ]
+  },
+  "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js": {
+    "file": "_next/static/chunks/layout-segment-context-D7e4Qfx7.js",
+    "name": "layout-segment-context",
+    "src": "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "../moe-portfolio/node_modules/vinext/dist/shims/streamed-icons.js": {
+    "file": "_next/static/chunks/streamed-icons-DakMrjCB.js",
+    "name": "streamed-icons",
+    "src": "../moe-portfolio/node_modules/vinext/dist/shims/streamed-icons.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "_Icon-D92rYXj8.js": {
+    "file": "_next/static/chunks/Icon-D92rYXj8.js",
+    "name": "Icon",
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "_api-url-6rLmDxsb.js": {
+    "file": "_next/static/chunks/api-url-6rLmDxsb.js",
+    "name": "api-url"
+  },
+  "_createLucideIcon-C_-qdbsN.js": {
+    "file": "_next/static/chunks/createLucideIcon-C_-qdbsN.js",
+    "name": "createLucideIcon",
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_Icon-D92rYXj8.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "_framework-D_rUT4EX.js": {
+    "file": "_next/static/chunks/framework-D_rUT4EX.js",
+    "name": "framework",
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js"
+    ]
+  },
+  "_rolldown-runtime-C60lm6uB.js": {
+    "file": "_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+    "name": "rolldown-runtime"
+  },
+  "app/beyond/activity-panels.tsx": {
+    "file": "_next/static/chunks/activity-panels-DLMX3isZ.js",
+    "name": "activity-panels",
+    "src": "app/beyond/activity-panels.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_api-url-6rLmDxsb.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "app/beyond/football-corner.tsx": {
+    "file": "_next/static/chunks/football-corner-B_-0Ajnn.js",
+    "name": "football-corner",
+    "src": "app/beyond/football-corner.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_api-url-6rLmDxsb.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/football-corner.u4hx_jET.css"
+    ]
+  },
+  "app/projects/support-case-builder/page.tsx": {
+    "file": "_next/static/chunks/page-D3KnOtZd.js",
+    "name": "page",
+    "src": "app/projects/support-case-builder/page.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/page.DsLkpBGj.css"
+    ]
+  },
+  "app/resume/print-button.tsx": {
+    "file": "_next/static/chunks/print-button-6htsJp-z.js",
+    "name": "print-button",
+    "src": "app/resume/print-button.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_createLucideIcon-C_-qdbsN.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "app/site-header.tsx": {
+    "file": "_next/static/chunks/site-header-O9kWry4R.js",
+    "name": "site-header",
+    "src": "app/site-header.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_createLucideIcon-C_-qdbsN.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "_next/static/chunks/index-6apBxAr8.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "dynamicImports": [
+      "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
+      "virtual:vinext-app-browser-entry",
+      "_Icon-D92rYXj8.js",
+      "app/beyond/activity-panels.tsx",
+      "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js",
+      "../moe-portfolio/node_modules/vinext/dist/shims/streamed-icons.js",
+      "app/site-header.tsx",
+      "app/resume/print-button.tsx",
+      "app/beyond/football-corner.tsx",
+      "app/projects/support-case-builder/page.tsx"
+    ]
+  }
+}
