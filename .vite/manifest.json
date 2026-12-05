@@ -1,6 +1,6 @@
 {
   "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-Bs2w5Irv.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-pntJfUhy.js",
     "name": "app-route-prefetch-policy",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -9,7 +9,7 @@
     ]
   },
   "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-D7e4Qfx7.js",
+    "file": "_next/static/chunks/layout-segment-context-CbjJqpzy.js",
     "name": "layout-segment-context",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -20,7 +20,7 @@
     ]
   },
   "../moe-portfolio/node_modules/vinext/dist/shims/streamed-icons.js": {
-    "file": "_next/static/chunks/streamed-icons-DakMrjCB.js",
+    "file": "_next/static/chunks/streamed-icons-B77DYGFv.js",
     "name": "streamed-icons",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/streamed-icons.js",
     "isDynamicEntry": true,
@@ -120,8 +120,22 @@
       "_framework-D_rUT4EX.js"
     ]
   },
+  "app/ufc/ufc-research.tsx": {
+    "file": "_next/static/chunks/ufc-research-CgMK_Wft.js",
+    "name": "ufc-research",
+    "src": "app/ufc/ufc-research.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_api-url-6rLmDxsb.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/ufc-research.BTp0L5Y0.css"
+    ]
+  },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-6apBxAr8.js",
+    "file": "_next/static/chunks/index-MYwajA3c.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -136,6 +150,7 @@
       "app/beyond/activity-panels.tsx",
       "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js",
       "../moe-portfolio/node_modules/vinext/dist/shims/streamed-icons.js",
+      "app/ufc/ufc-research.tsx",
       "app/site-header.tsx",
       "app/resume/print-button.tsx",
       "app/beyond/football-corner.tsx",
