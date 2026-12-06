@@ -1,6 +1,6 @@
 {
   "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-CDvmT9kE.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-BGoZgBQI.js",
     "name": "app-route-prefetch-policy",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -9,7 +9,7 @@
     ]
   },
   "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-3i5BBw8x.js",
+    "file": "_next/static/chunks/layout-segment-context-DjQG4GV5.js",
     "name": "layout-segment-context",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -87,7 +87,7 @@
     ]
   },
   "app/computer-screen.tsx": {
-    "file": "_next/static/chunks/computer-screen-Cl5z87Wn.js",
+    "file": "_next/static/chunks/computer-screen-C0PCbc2P.js",
     "name": "computer-screen",
     "src": "app/computer-screen.tsx",
     "isDynamicEntry": true,
@@ -159,7 +159,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-VEM8lsLo.js",
+    "file": "_next/static/chunks/index-BHSHSs-N.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
