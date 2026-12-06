@@ -1,6 +1,6 @@
 {
   "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-D3VxtbSl.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-CDvmT9kE.js",
     "name": "app-route-prefetch-policy",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -9,7 +9,7 @@
     ]
   },
   "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-CnMLcnSU.js",
+    "file": "_next/static/chunks/layout-segment-context-3i5BBw8x.js",
     "name": "layout-segment-context",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -20,7 +20,7 @@
     ]
   },
   "../moe-portfolio/node_modules/vinext/dist/shims/streamed-icons.js": {
-    "file": "_next/static/chunks/streamed-icons-tr6xnzDJ.js",
+    "file": "_next/static/chunks/streamed-icons-OxY85Jz7.js",
     "name": "streamed-icons",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/streamed-icons.js",
     "isDynamicEntry": true,
@@ -29,8 +29,8 @@
       "_framework-D_rUT4EX.js"
     ]
   },
-  "_Icon-BG_9cnJk.js": {
-    "file": "_next/static/chunks/Icon-BG_9cnJk.js",
+  "_Icon-DblX3nbS.js": {
+    "file": "_next/static/chunks/Icon-DblX3nbS.js",
     "name": "Icon",
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
@@ -41,12 +41,12 @@
     "file": "_next/static/chunks/api-url-6rLmDxsb.js",
     "name": "api-url"
   },
-  "_createLucideIcon-FhygPgBB.js": {
-    "file": "_next/static/chunks/createLucideIcon-FhygPgBB.js",
+  "_createLucideIcon-BwzJ7XaQ.js": {
+    "file": "_next/static/chunks/createLucideIcon-BwzJ7XaQ.js",
     "name": "createLucideIcon",
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_Icon-BG_9cnJk.js",
+      "_Icon-DblX3nbS.js",
       "_framework-D_rUT4EX.js"
     ]
   },
@@ -73,7 +73,7 @@
     ]
   },
   "app/beyond/football-corner.tsx": {
-    "file": "_next/static/chunks/football-corner-B_-0Ajnn.js",
+    "file": "_next/static/chunks/football-corner-BgUYLRij.js",
     "name": "football-corner",
     "src": "app/beyond/football-corner.tsx",
     "isDynamicEntry": true,
@@ -83,7 +83,7 @@
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/football-corner.u4hx_jET.css"
+      "_next/static/css/football-corner.C_0ZfOvk.css"
     ]
   },
   "app/computer-screen.tsx": {
@@ -96,8 +96,22 @@
       "_framework-D_rUT4EX.js"
     ]
   },
+  "app/football/football-library.tsx": {
+    "file": "_next/static/chunks/football-library-Vs3v0Jr_.js",
+    "name": "football-library",
+    "src": "app/football/football-library.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_api-url-6rLmDxsb.js",
+      "_framework-D_rUT4EX.js"
+    ],
+    "css": [
+      "_next/static/css/football-library.CiJbe3nz.css"
+    ]
+  },
   "app/projects/support-case-builder/page.tsx": {
-    "file": "_next/static/chunks/page-BvcydqTx.js",
+    "file": "_next/static/chunks/page-CKkhJvD8.js",
     "name": "page",
     "src": "app/projects/support-case-builder/page.tsx",
     "isDynamicEntry": true,
@@ -110,28 +124,28 @@
     ]
   },
   "app/resume/print-button.tsx": {
-    "file": "_next/static/chunks/print-button-CYQRnM9O.js",
+    "file": "_next/static/chunks/print-button-tMj5GSsH.js",
     "name": "print-button",
     "src": "app/resume/print-button.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_createLucideIcon-FhygPgBB.js",
+      "_createLucideIcon-BwzJ7XaQ.js",
       "_framework-D_rUT4EX.js"
     ]
   },
   "app/site-header.tsx": {
-    "file": "_next/static/chunks/site-header-3lrv5hbQ.js",
+    "file": "_next/static/chunks/site-header-DohsF-6u.js",
     "name": "site-header",
     "src": "app/site-header.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_createLucideIcon-FhygPgBB.js",
+      "_createLucideIcon-BwzJ7XaQ.js",
       "_framework-D_rUT4EX.js"
     ]
   },
   "app/ufc/ufc-research.tsx": {
-    "file": "_next/static/chunks/ufc-research-47IBg803.js",
+    "file": "_next/static/chunks/ufc-research-nUTQYKDT.js",
     "name": "ufc-research",
     "src": "app/ufc/ufc-research.tsx",
     "isDynamicEntry": true,
@@ -141,11 +155,11 @@
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/ufc-research.CkT8QSH_.css"
+      "_next/static/css/ufc-research.D12oDNcJ.css"
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-CkEizKIt.js",
+    "file": "_next/static/chunks/index-VEM8lsLo.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -157,7 +171,7 @@
       "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
       "virtual:vinext-app-browser-entry",
       "app/computer-screen.tsx",
-      "_Icon-BG_9cnJk.js",
+      "_Icon-DblX3nbS.js",
       "app/beyond/activity-panels.tsx",
       "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js",
       "../moe-portfolio/node_modules/vinext/dist/shims/streamed-icons.js",
@@ -165,7 +179,8 @@
       "app/site-header.tsx",
       "app/resume/print-button.tsx",
       "app/beyond/football-corner.tsx",
-      "app/projects/support-case-builder/page.tsx"
+      "app/projects/support-case-builder/page.tsx",
+      "app/football/football-library.tsx"
     ]
   }
 }
