@@ -1,6 +1,6 @@
 {
   "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-DJe1KD8j.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-COgBY0zn.js",
     "name": "app-route-prefetch-policy",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -9,7 +9,7 @@
     ]
   },
   "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-ClEiV85-.js",
+    "file": "_next/static/chunks/layout-segment-context-DnorPG0X.js",
     "name": "layout-segment-context",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -20,7 +20,7 @@
     ]
   },
   "../moe-portfolio/node_modules/vinext/dist/shims/streamed-icons.js": {
-    "file": "_next/static/chunks/streamed-icons-UVeKuoEd.js",
+    "file": "_next/static/chunks/streamed-icons-20nPfslU.js",
     "name": "streamed-icons",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/streamed-icons.js",
     "isDynamicEntry": true,
@@ -61,6 +61,15 @@
     "file": "_next/static/chunks/rolldown-runtime-C60lm6uB.js",
     "name": "rolldown-runtime"
   },
+  "_site-theme-toggle-DSVelrqE.js": {
+    "file": "_next/static/chunks/site-theme-toggle-DSVelrqE.js",
+    "name": "site-theme-toggle",
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_createLucideIcon-C_-qdbsN.js",
+      "_framework-D_rUT4EX.js"
+    ]
+  },
   "app/beyond/activity-panels.tsx": {
     "file": "_next/static/chunks/activity-panels-DLMX3isZ.js",
     "name": "activity-panels",
@@ -97,7 +106,7 @@
     ]
   },
   "app/contact-form.tsx": {
-    "file": "_next/static/chunks/contact-form-aSwjW2rk.js",
+    "file": "_next/static/chunks/contact-form-C74ymkRB.js",
     "name": "contact-form",
     "src": "app/contact-form.tsx",
     "isDynamicEntry": true,
@@ -108,7 +117,7 @@
     ]
   },
   "app/football/football-library.tsx": {
-    "file": "_next/static/chunks/football-library-2hA58d7c.js",
+    "file": "_next/static/chunks/football-library-Bq1VFiAl.js",
     "name": "football-library",
     "src": "app/football/football-library.tsx",
     "isDynamicEntry": true,
@@ -122,20 +131,21 @@
     ]
   },
   "app/projects/support-case-builder/page.tsx": {
-    "file": "_next/static/chunks/page-CloNK2f1.js",
+    "file": "_next/static/chunks/page-GzD2q6vO.js",
     "name": "page",
     "src": "app/projects/support-case-builder/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
+      "_site-theme-toggle-DSVelrqE.js",
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/page.lT16DOhj.css"
+      "_next/static/css/page.CfttbNL-.css"
     ]
   },
   "app/resume/print-button.tsx": {
-    "file": "_next/static/chunks/print-button-DpS03RJR.js",
+    "file": "_next/static/chunks/print-button-Bcn2asLO.js",
     "name": "print-button",
     "src": "app/resume/print-button.tsx",
     "isDynamicEntry": true,
@@ -145,18 +155,19 @@
     ]
   },
   "app/site-header.tsx": {
-    "file": "_next/static/chunks/site-header-BecsOVnt.js",
+    "file": "_next/static/chunks/site-header-Bm6gvv_Q.js",
     "name": "site-header",
     "src": "app/site-header.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
+      "_site-theme-toggle-DSVelrqE.js",
       "_createLucideIcon-C_-qdbsN.js",
       "_framework-D_rUT4EX.js"
     ]
   },
   "app/ufc/ufc-research.tsx": {
-    "file": "_next/static/chunks/ufc-research-CNjSpJbc.js",
+    "file": "_next/static/chunks/ufc-research-BTbmJBNE.js",
     "name": "ufc-research",
     "src": "app/ufc/ufc-research.tsx",
     "isDynamicEntry": true,
@@ -170,7 +181,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-Xe5mVoDc.js",
+    "file": "_next/static/chunks/index-C6sFnyJx.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
