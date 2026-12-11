@@ -1,6 +1,6 @@
 {
   "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-Cz6SH11V.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-CtJXLkxL.js",
     "name": "app-route-prefetch-policy",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -9,7 +9,7 @@
     ]
   },
   "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-fOuYKm20.js",
+    "file": "_next/static/chunks/layout-segment-context-qgmLVgh0.js",
     "name": "layout-segment-context",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -37,10 +37,6 @@
       "_framework-D_rUT4EX.js"
     ]
   },
-  "_api-url-6rLmDxsb.js": {
-    "file": "_next/static/chunks/api-url-6rLmDxsb.js",
-    "name": "api-url"
-  },
   "_createLucideIcon-C_-qdbsN.js": {
     "file": "_next/static/chunks/createLucideIcon-C_-qdbsN.js",
     "name": "createLucideIcon",
@@ -50,9 +46,16 @@
       "_framework-D_rUT4EX.js"
     ]
   },
-  "_football-highlights-BqNj0R7P.js": {
-    "file": "_next/static/chunks/football-highlights-BqNj0R7P.js",
-    "name": "football-highlights"
+  "_extended-highlights-BPLnv9JD.js": {
+    "file": "_next/static/chunks/extended-highlights-BPLnv9JD.js",
+    "name": "extended-highlights"
+  },
+  "_football-highlights-Bv4ZEDyo.js": {
+    "file": "_next/static/chunks/football-highlights-Bv4ZEDyo.js",
+    "name": "football-highlights",
+    "imports": [
+      "_extended-highlights-BPLnv9JD.js"
+    ]
   },
   "_framework-D_rUT4EX.js": {
     "file": "_next/static/chunks/framework-D_rUT4EX.js",
@@ -75,14 +78,14 @@
     ]
   },
   "app/beyond/football-corner.tsx": {
-    "file": "_next/static/chunks/football-corner-DYfCnVTx.js",
+    "file": "_next/static/chunks/football-corner-CRPVK1RH.js",
     "name": "football-corner",
     "src": "app/beyond/football-corner.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_api-url-6rLmDxsb.js",
-      "_football-highlights-BqNj0R7P.js",
+      "_extended-highlights-BPLnv9JD.js",
+      "_football-highlights-Bv4ZEDyo.js",
       "_framework-D_rUT4EX.js"
     ],
     "css": [
@@ -111,14 +114,14 @@
     ]
   },
   "app/football/football-library.tsx": {
-    "file": "_next/static/chunks/football-library-DR-Y44Nc.js",
+    "file": "_next/static/chunks/football-library-AgGd3oY7.js",
     "name": "football-library",
     "src": "app/football/football-library.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_api-url-6rLmDxsb.js",
-      "_football-highlights-BqNj0R7P.js",
+      "_extended-highlights-BPLnv9JD.js",
+      "_football-highlights-Bv4ZEDyo.js",
       "_framework-D_rUT4EX.js"
     ],
     "css": [
@@ -162,21 +165,21 @@
     ]
   },
   "app/ufc/ufc-research.tsx": {
-    "file": "_next/static/chunks/ufc-research-CyUOtGTR.js",
+    "file": "_next/static/chunks/ufc-research-9NXCUIYz.js",
     "name": "ufc-research",
     "src": "app/ufc/ufc-research.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_api-url-6rLmDxsb.js",
+      "_extended-highlights-BPLnv9JD.js",
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/ufc-research.BfjAP8r2.css"
+      "_next/static/css/ufc-research.BQyMiXv6.css"
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-DHmRuqVN.js",
+    "file": "_next/static/chunks/index-WHnCz5sW.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,

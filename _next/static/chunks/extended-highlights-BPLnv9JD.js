@@ -1,0 +1,1 @@
+var e=`https://moe-portfolio.mohammad-alshaikh.workers.dev`;function t(t){return e+t}var n=480;function r(e){return!!(e&&Number.isFinite(e.durationSeconds)&&e.durationSeconds>=n)}export{t as n,r as t};
