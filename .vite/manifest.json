@@ -1,6 +1,6 @@
 {
   "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-CB05dOb1.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-Q_8UleLr.js",
     "name": "app-route-prefetch-policy",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -9,7 +9,7 @@
     ]
   },
   "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-BdOaYalE.js",
+    "file": "_next/static/chunks/layout-segment-context-CV3R-Hsi.js",
     "name": "layout-segment-context",
     "src": "../moe-portfolio/node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -165,7 +165,7 @@
     ]
   },
   "app/ufc/ufc-research.tsx": {
-    "file": "_next/static/chunks/ufc-research-DQaYrp0g.js",
+    "file": "_next/static/chunks/ufc-research-hD4Fc1q_.js",
     "name": "ufc-research",
     "src": "app/ufc/ufc-research.tsx",
     "isDynamicEntry": true,
@@ -175,11 +175,11 @@
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/ufc-research.CoXuRqQy.css"
+      "_next/static/css/ufc-research.JFm8aUta.css"
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-C6oNteZZ.js",
+    "file": "_next/static/chunks/index-XaJlVp3z.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
